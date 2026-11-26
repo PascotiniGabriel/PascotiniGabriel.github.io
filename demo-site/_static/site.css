@@ -72,7 +72,7 @@ body{--ink:#161a22;--muted:#5d6675;--line:#e6e4df;--bg:#fff;--bg-alt:#f7f5f1;--c
 .hero-full .bg{position:absolute;inset:0;overflow:hidden}
 .hero-full .bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero-full .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,22,.42) 0%,rgba(8,12,22,.18) 35%,rgba(8,12,22,.78) 100%)}
-.hero-full .inner{position:relative;width:100%;padding:90px 0 0}
+.hero-full .inner{position:relative;width:100%;padding:56px 16px 0}
 .hero-full h1{font-weight:600;font-size:clamp(40px,7vw,84px);max-width:15ch;text-wrap:balance}
 .hero-full .eyebrow{color:#fff;opacity:.9}
 .hero-full .inner{padding-bottom:28px}
@@ -316,3 +316,17 @@ body{--ink:#161a22;--muted:#5d6675;--line:#e6e4df;--bg:#fff;--bg-alt:#f7f5f1;--c
 .blog-post h2{font-size:26px;margin:28px 0 10px}
 .blog-post p,.blog-post li{font-size:18px}
 @media(min-width:900px){.portal-item{grid-template-columns:1.1fr 1fr;gap:34px}}
+
+/* ajustes de celular: gutter 16px, toques >=44px, WhatsApp fixo sem cobrir conteúdo */
+@media(max-width:640px){
+.wrap{padding:0 16px}
+.section{padding:44px 0}
+.hero-full{min-height:0}
+.hero-full h1{font-size:clamp(32px,9.4vw,40px)}
+.hero .actions .btn{flex:1 1 100%;min-height:48px;font-size:16px}
+.btn{min-height:44px;font-size:16px}
+.menu a{min-height:48px;display:flex;align-items:center}
+.menu{padding:6px 16px 14px}
+.sec-head p{font-size:16px}
+body{padding-bottom:76px}
+}
