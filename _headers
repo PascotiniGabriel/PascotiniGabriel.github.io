@@ -16,3 +16,6 @@
 
 /demo/assets/*
   Cache-Control: public, max-age=31536000, immutable
+
+/apresentacao-deck/*
+  X-Robots-Tag: noindex, nofollow
