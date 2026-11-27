@@ -330,3 +330,21 @@ body{--ink:#161a22;--muted:#5d6675;--line:#e6e4df;--bg:#fff;--bg-alt:#f7f5f1;--c
 .sec-head p{font-size:16px}
 body{padding-bottom:76px}
 }
+
+
+/* ---- construtor: depoimentos, blog, chamada, mapa, paginas proprias ---- */
+.testi-grid{display:grid;gap:16px;grid-template-columns:1fr}
+.testi{margin:0;padding:22px;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);display:flex;flex-direction:column;gap:12px}
+.testi .stars{color:var(--line);letter-spacing:2px;font-size:18px}.testi .stars .on{color:var(--accent)}
+.testi blockquote{margin:0;font-size:17px;line-height:1.55}
+.testi figcaption{display:flex;flex-direction:column;font-size:14px;color:var(--muted)}.testi figcaption strong{color:var(--ink);font-size:15px}
+.post-grid{display:grid;gap:16px;grid-template-columns:1fr}
+.post-card{display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;color:var(--ink)}
+.post-card img{width:100%;aspect-ratio:5/3;object-fit:cover}.post-card div{padding:16px 18px 20px}
+.post-card h3{margin:0 0 6px;font-size:19px}.post-card p{margin:0;color:var(--muted);font-size:15px}
+.cta-band{background:var(--primary);color:var(--on-primary);text-align:center}
+.cta-band h2{margin:0 0 10px;color:inherit}.cta-band p{margin:0 auto 22px;max-width:560px;opacity:.9}
+.map-frame{width:100%;height:340px;border:0;border-radius:var(--radius)}
+.map-ph{display:flex;align-items:center;justify-content:center;gap:10px;height:260px;background:var(--bg-alt);border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted)}
+.cp-cover{width:100%;height:auto;border-radius:var(--radius);margin:0 0 22px}
+@media(min-width:760px){.testi-grid,.post-grid{grid-template-columns:repeat(3,1fr)}.map-frame{height:420px}}
